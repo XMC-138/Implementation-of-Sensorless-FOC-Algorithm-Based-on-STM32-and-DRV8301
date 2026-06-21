@@ -1,0 +1,11 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'my_pmsm'
+compiling pmsm.c...
+..\PMSM\pmsm.c(37): error:  #136: struct "<unnamed>"  has no field "iq_ref"
+      rtU.iq_ref = 0.5F;
+..\PMSM\pmsm.c(38): error:  #136: struct "<unnamed>"  has no field "id_ref"
+      rtU.id_ref = 0.0F;
+..\PMSM\pmsm.c: 0 warnings, 2 errors
+"my_pmsm\my_pmsm.axf" - 2 Error(s), 0 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:02
